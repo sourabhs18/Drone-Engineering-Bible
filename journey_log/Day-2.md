@@ -59,4 +59,3 @@ Drones are categorized by their physical structure and how they generate aerodyn
 
 ![Drone Types Comparison](./drone-types-comparison.png)
 
-*Add the actual image file `drone-types-comparison.png` to the same folder when available.*
